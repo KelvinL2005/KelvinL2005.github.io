@@ -44,8 +44,9 @@ Rules that apply everywhere:
 - [x] A reflection (what I did / what I learned / how it connects to my goals) on every artifact.
 - [x] Critiques on Pokémon Team Analyzer and Grease Trap.
 - [x] Contact page.
-- [ ] Goals page: SMART goals with progress, EQ reflection (Module 7), My Vision as an Engineer (Module 8).
-- [ ] A few curated self-assessments, each with what I learned.
+- [x] Goals page: SMART goals, EQ reflection (Module 7), My Vision as an Engineer (Module 8).
+- [ ] Goals page: progress update on each of the six SMART goals.
+- [x] Curated self-assessments: the two EQ quizzes, with a reflection.
 - [ ] Act on Peer Review 2 feedback (Goals page; measurable, dated goals; Poker code link or screenshot; VisualOS screenshot).
 
 ## Next

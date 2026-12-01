@@ -50,7 +50,8 @@
                     <li><a href="about.html">About Me</a></li>
                     <li><a href="career.html">Career</a></li>
                     <li><a href="projects.html" aria-current="page">Projects</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -66,7 +67,7 @@
 
     <main id="main">
         <section class="section section--tight">
-            <p class="section__intro" data-reveal>Each project is tagged with the Lassonde undergraduate competencies it demonstrates, with a short note on why.</p>
+            <p class="section__intro" data-reveal>Each project includes the story behind it, the Lassonde undergraduate competencies it demonstrates, and a reflection on what I did, what I learned and how it connects to my goals. Pok&eacute;mon Team Analyzer and Grease Trap also include an honest critique.</p>
         </section>
         <!-- ---------- Projects ---------- -->
         <!-- Each card: title, what it is (summary), why I built it (spark), how (points) -->
@@ -98,6 +99,22 @@
                         <ul class="competencies__tags"><li>Critical thinking and problem-solving skills</li><li>Accessing and Analyzing Information Skills</li><li>Curiosity and Imagination Skills</li></ul>
                         <p class="competencies__caption">I turned a problem from my own playthroughs into a tool: it pulls structured data from the PokeAPI and analyzes type matchups to find a team's weak points, and I'm exploring how AI can suggest fixes.</p>
                     </div>
+                    <div class="reflection">
+                        <p class="reflection__label">Reflection</p>
+                        <dl class="reflection__list">
+                            <div><dt>What I did</dt><dd>I'm building a full-stack app: a React and TypeScript frontend, a Node and Express backend that pulls data from the PokeAPI, and an AI feature that grades a team and suggests changes.</dd></div>
+                            <div><dt>What I learned</dt><dd>Connecting to outside services taught me how much an app depends on things I don't control. When the Gemini API returned a 503 error, the analysis simply stopped working, and I had no fallback.</dd></div>
+                            <div><dt>How it connects to my goals</dt><dd>That moment is a big part of why I'm interested in DevOps. This is the project I plan to containerize and deploy, so I can learn how real services are built, shipped and kept running.</dd></div>
+                        </dl>
+                    </div>
+                    <div class="critique">
+                        <p class="critique__label">Critique</p>
+                        <dl class="critique__list">
+                            <div><dt>What worked</dt><dd>Splitting the app into a frontend and a backend kept each part manageable, and using real PokeAPI data made the analysis useful right away.</dd></div>
+                            <div><dt>What I'd do differently</dt><dd>I'd plan for failure from the start: handle API errors with a clear message or a fallback, add tests, and think about how the app will be deployed before building features, not after.</dd></div>
+                            <div><dt>What it taught me about myself as an engineer</dt><dd>I'm good at getting a feature working quickly, but I need to think about reliability earlier. That's exactly the gap DevOps fills, which is why I'm heading in that direction.</dd></div>
+                        </dl>
+                    </div>
                     <div class="card__links">
                         <a class="btn btn--small" href="https://github.com/KelvinL2005/pokemon-team-analyzer" target="_blank" rel="noopener">View code</a>
                     </div>
@@ -125,6 +142,14 @@
                         <p class="competencies__label">Lassonde competencies</p>
                         <ul class="competencies__tags"><li>Curiosity and Imagination Skills</li><li>Critical thinking and problem-solving skills</li><li>Communication Skills</li></ul>
                         <p class="competencies__caption">As a visual learner, I imagined a way to watch algorithms run step by step. To animate each data structure I first had to understand it inside out, and the finished tool explains those ideas visually to anyone who uses it.</p>
+                    </div>
+                    <div class="reflection">
+                        <p class="reflection__label">Reflection</p>
+                        <dl class="reflection__list">
+                            <div><dt>What I did</dt><dd>I built an interactive visualizer in React and TypeScript that animates algorithms step by step across several data structures.</dd></div>
+                            <div><dt>What I learned</dt><dd>To animate an algorithm, I had to understand every step well enough to show it on screen. Building the tool taught me the data structures better than reading about them did, and taught me to manage complex state with React hooks.</dd></div>
+                            <div><dt>How it connects to my goals</dt><dd>Breaking a complex system into small, visible steps is how I want to approach infrastructure too: understand each piece and what it's doing before automating it.</dd></div>
+                        </dl>
                     </div>
                     <div class="card__links">
                         <a class="btn btn--small" href="https://github.com/KelvinL2005/visualos" target="_blank" rel="noopener">View code</a>
@@ -157,6 +182,22 @@
                         <ul class="competencies__tags"><li>Collaboration and Leadership Skills</li><li>Agility and Adaptability Skills</li><li>Communication Skills</li></ul>
                         <p class="competencies__caption">Four friends, one week: I learned Godot from scratch in a day, owned the cooking mechanics, and coordinated our feature pipeline and Git workflow. Talking problems through as a team is how we shipped on time and placed in the top 30% of 1,000+ entries.</p>
                     </div>
+                    <div class="reflection">
+                        <p class="reflection__label">Reflection</p>
+                        <dl class="reflection__list">
+                            <div><dt>What I did</dt><dd>With three friends, I built a drive-thru horror game in Godot for a one-week Halloween game jam. I built the cooking mechanics and set up our shared Git workflow.</dd></div>
+                            <div><dt>What I learned</dt><dd>I learned a new engine and language in a day, and I learned how much version control matters on a team. Feature branches and merge reviews let four people work at once without breaking each other's work.</dd></div>
+                            <div><dt>How it connects to my goals</dt><dd>This was the first time I saw the problem DevOps solves: helping a team ship changes safely and quickly. It's the experience that pointed me toward DevOps.</dd></div>
+                        </dl>
+                    </div>
+                    <div class="critique">
+                        <p class="critique__label">Critique</p>
+                        <dl class="critique__list">
+                            <div><dt>What worked</dt><dd>Diagramming the game's flow before writing code meant everyone knew how their part fit in, and our branching strategy meant zero integration bugs at submission.</dd></div>
+                            <div><dt>What I'd do differently</dt><dd>We merged and tested every change by hand. Next time I'd set up an automated build that checks each merge, so problems show up in minutes instead of during the final crunch.</dd></div>
+                            <div><dt>What it taught me about myself as an engineer</dt><dd>I enjoy the coordination side of engineering, keeping everyone's work fitting together, as much as writing the features myself.</dd></div>
+                        </dl>
+                    </div>
                     <div class="card__links">
                         <a class="btn btn--small btn--primary" href="https://doomfishy.itch.io/grease-trap" target="_blank" rel="noopener">Play on itch.io</a>
                     </div>
@@ -184,6 +225,14 @@
                         <ul class="competencies__tags"><li>Critical thinking and problem-solving skills</li><li>Communication Skills</li></ul>
                         <p class="competencies__caption">Evaluating all 10 hand rankings meant working through edge cases where the same cards could fit more than one ranking, and I built the game to teach my computer science class how core OOP concepts fit together.</p>
                     </div>
+                    <div class="reflection">
+                        <p class="reflection__label">Reflection</p>
+                        <dl class="reflection__list">
+                            <div><dt>What I did</dt><dd>In high school I built a Three Card Poker game in Java with a Swing interface, to show my class how core OOP concepts fit together.</dd></div>
+                            <div><dt>What I learned</dt><dd>Poker rules look simple, but the edge cases are where the real work is. I learned to design the logic around those cases instead of only the obvious path, and to keep logic, models and UI separate.</dd></div>
+                            <div><dt>How it connects to my goals</dt><dd>Thinking about what could go wrong is a habit I use every day at the service desk, and one I'll need in DevOps, where the unusual case is usually what takes a system down.</dd></div>
+                        </dl>
+                    </div>
                 </article>
      <!-- ---------- More Coming Soon ---------- -->
                 <article class="card card--next" id="coming-soon" data-reveal>
@@ -204,7 +253,7 @@
             <div>
                 <p class="footer__name">Kelvin Liu</p>
                 <p><a href="mailto:kliu05@my.yorku.ca">kliu05@my.yorku.ca</a></p>
-                <p>Last updated: <time datetime="2026-11-27">November 27, 2026</time></p>
+                <p>Last updated: <time datetime="2026-12-01">December 1, 2026</time></p>
             </div>
             <ul class="footer__links">
                 <li><a href="https://www.linkedin.com/in/kelvin-l-a22079233" target="_blank" rel="noopener">LinkedIn</a></li>

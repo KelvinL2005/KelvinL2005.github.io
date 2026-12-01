@@ -38,6 +38,16 @@ Rules that apply everywhere:
 - [x] Career: résumé PDF embedded with Download and Open buttons (`assets/docs/`).
 - [x] Tags: 1–3 Lassonde competencies plus a caption on the Why Me video, all four projects and the PC build.
 
+## Section 3 checklist (due Fri Dec 4)
+- [x] Six pages in the menu: Home, About Me, Career, Projects, Goals, Contact.
+- [x] Purpose statement on Home, next to the Why Me video.
+- [x] A reflection (what I did / what I learned / how it connects to my goals) on every artifact.
+- [x] Critiques on Pokémon Team Analyzer and Grease Trap.
+- [x] Contact page.
+- [ ] Goals page: SMART goals with progress, EQ reflection (Module 7), My Vision as an Engineer (Module 8).
+- [ ] A few curated self-assessments, each with what I learned.
+- [ ] Act on Peer Review 2 feedback (Goals page; measurable, dated goals; Poker code link or screenshot; VisualOS screenshot).
+
 ## Next
 - [ ] Project screenshots or short GIFs for Pokemon Team Analyzer and VisualOS.
 - [ ] Live demo links once the projects are deployed.

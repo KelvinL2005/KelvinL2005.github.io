@@ -45,9 +45,10 @@ Rules that apply everywhere:
 - [x] Critiques on Pokémon Team Analyzer and Grease Trap.
 - [x] Contact page.
 - [x] Goals page: SMART goals, EQ reflection (Module 7), My Vision as an Engineer (Module 8).
-- [ ] Goals page: progress update on each of the six SMART goals.
+- [x] Goals page: progress update on each of the six SMART goals.
 - [x] Curated self-assessments: the two EQ quizzes, with a reflection.
-- [ ] Act on Peer Review 2 feedback (Goals page; measurable, dated goals; Poker code link or screenshot; VisualOS screenshot).
+- [x] Act on Peer Review 2 feedback: Goals page with dated, measurable goals and progress.
+- [ ] Optional reviewer items: Poker code link or screenshot, VisualOS screenshot or demo link.
 
 ## Next
 - [ ] Project screenshots or short GIFs for Pokemon Team Analyzer and VisualOS.

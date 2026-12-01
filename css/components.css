@@ -699,6 +699,259 @@
     font-size: 0.95rem;
 }
 
+/* ---------- Reflection and critique ----------
+   Every artifact ends with a reflection (what I did, what I learned, how it connects
+   to my goals). Two also carry a critique. Labels stay small so the writing leads. */
+.reflection,
+.critique {
+    margin-top: 1.25rem;
+    padding: 1rem 1.1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.card .reflection,
+.card .critique {
+    margin: 0 0 1.25rem;
+}
+
+.reflection__label,
+.critique__label {
+    margin: 0 0 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--heading);
+}
+
+/* The critique is set apart with a gold edge: it's the honest, self-critical part */
+.critique {
+    border-left: 3px solid var(--gold);
+}
+
+.critique__label {
+    color: var(--gold);
+}
+
+.reflection__list,
+.critique__list {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.reflection__list dt,
+.critique__list dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--red-bright);
+}
+
+.critique__list dt {
+    color: var(--gold);
+}
+
+.reflection__list dd,
+.critique__list dd {
+    margin: 0.15rem 0 0;
+    font-size: 0.95rem;
+}
+
+/* ---------- Home: purpose statement next to the Why Me video ---------- */
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.intro__purpose {
+    font-size: 1.1rem;
+    color: var(--heading);
+}
+
+/* ---------- Contact page ---------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+/* ---------- Goals page: SMART goals grouped by competency ---------- */
+.goal-group + .goal-group {
+    margin-top: 1.25rem;
+}
+
+.goal-group__why {
+    margin: 0.75rem 0 1.25rem;
+}
+
+.goal-group__workplace {
+    margin: 1.25rem 0 0;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.goal-group strong {
+    color: var(--heading);
+}
+
+.goals {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.goal {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.goal__deadline {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--red-bright);
+}
+
+.goal__text {
+    flex: 1;
+    color: var(--heading);
+}
+
+.goal__progress {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.goal__status {
+    display: inline-block;
+    margin-right: 0.4rem;
+    padding: 0.05rem 0.55rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+}
+
+.goal__status--done {
+    color: #4ade80;
+    border-color: rgba(74, 222, 128, 0.45);
+}
+
+.goal__status--progress {
+    color: var(--gold);
+    border-color: rgba(255, 194, 26, 0.45);
+}
+
+.goal__status--pending {
+    color: var(--muted);
+}
+
+/* ---------- Goals page: EQ scores ---------- */
+.eq {
+    display: grid;
+    grid-template-columns: 1fr 2.4fr;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.scores {
+    display: grid;
+    gap: 1rem;
+}
+
+.score {
+    padding: 1.25rem;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--red);
+    border-radius: var(--radius);
+}
+
+.score__value {
+    margin: 0;
+    font-family: var(--font-head);
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--heading);
+}
+
+.score__value span {
+    font-size: 1.1rem;
+    color: var(--muted);
+}
+
+.score__label {
+    margin: 0.3rem 0 0;
+    font-size: 0.9rem;
+}
+
+/* ---------- Goals page: vision ---------- */
+.vision h3 {
+    margin: 1.75rem 0 0.6rem;
+    font-size: 1.15rem;
+    color: var(--heading);
+}
+
+.vision h3:first-child {
+    margin-top: 0;
+}
+
+.vision__figure {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1.25rem;
+    align-items: center;
+    margin: 0 0 1.25rem;
+}
+
+.vision__figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.vision__figure figcaption {
+    font-size: 0.95rem;
+    color: var(--text);
+}
+
+.vision__ref {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* ---------- Content still to be added (shown only until it's filled in) ---------- */
+.pending {
+    display: grid;
+    place-items: center;
+    min-height: 8rem;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+}
+
+.pending p {
+    margin: 0;
+}
+
 /* ---------- Video and résumé ---------- */
 .video {
     position: relative;
@@ -1171,7 +1424,12 @@
     .hobbies,
     .explore,
     .offer,
-    .featured {
+    .featured,
+    .intro,
+    .contact-grid,
+    .goals,
+    .eq,
+    .vision__figure {
         grid-template-columns: 1fr;
     }
 

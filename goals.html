@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals | Kelvin Liu</title>
+    <meta name="description" content="Kelvin Liu's SMART goals and progress, emotional intelligence reflection, and vision as an engineer working toward DevOps and cloud infrastructure.">
+    <meta name="theme-color" content="#0b0f1a">
+
+    <meta property="og:title" content="Goals | Kelvin Liu">
+    <meta property="og:description" content="Kelvin Liu's SMART goals and progress, emotional intelligence reflection, and vision as an engineer working toward DevOps and cloud infrastructure.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kelvinl2005.github.io/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/optimus_primeFavicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <!-- Lets CSS know JS is available so it can enhance the nav and animations -->
+    <script>document.documentElement.classList.add("js");</script>
+    <!-- "defer" scripts run in order after the HTML is parsed, so GSAP is ready before ours -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/reveal.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ---------- Nav (same on every page) ---------- -->
+    <header class="hud">
+        <div class="hud__inner">
+            <a class="hud__brand" href="index.html">
+                <img src="assets/img/autobot.png" alt="" width="40" height="40">
+                <span>Kelvin Liu</span>
+            </a>
+
+            <button class="hud__toggle" type="button" aria-expanded="false" aria-controls="hud-menu">
+                <span class="hud__toggle-bar"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+
+            <nav id="hud-menu" class="hud__menu" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="goals.html" aria-current="page">Goals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ---------- Page header ---------- -->
+    <section class="page-head">
+        <div class="page-head__inner">
+            <h1 class="chrome-title page-head__title" data-intro>Goals</h1>
+            <p class="page-head__intro" data-intro>Where I'm headed, how I'll measure it, and what I've learned about myself along the way.</p>
+        </div>
+    </section>
+
+    <main id="main">
+        <!-- ---------- SMART goals ---------- -->
+        <section id="smart-goals" class="section">
+            <h2 class="section__title" data-reveal>SMART Goals</h2>
+            <p class="section__intro" data-reveal>Three Lassonde competencies I'm developing during my 12-month co-op, each with two specific, measurable goals, a deadline, and my progress so far.</p>
+            <article class="panel goal-group" data-reveal>
+                <ul class="competencies__tags"><li>Initiative taking and entrepreneurial skills</li></ul>
+                <p class="goal-group__why"><strong>Why this competency:</strong> I want to lean into a career in DevOps, but my program is broadly computer science and my co-op is on the service desk, not infrastructure. That means the learning has to be self-driven, outside formal coursework. I've started informally, but it's easy to let slide without accountability, and a full work term without coursework is a real chance to build these skills consistently.</p>
+                <ol class="goals">
+                    <li class="goal">
+                        <p class="goal__deadline">By March 2027</p>
+                        <p class="goal__text">Complete self-directed learning in three DevOps areas (CI/CD pipelines, containerization with Docker, and infrastructure as code), with a deployed project or portfolio entry as evidence for each.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--progress">In progress</span> Learning is under way. Containerizing Pok&eacute;mon Team Analyzer is my next step, and I plan to pick up the pace in the new year.</p>
+                    </li>
+                    <li class="goal">
+                        <p class="goal__deadline">By June 2027</p>
+                        <p class="goal__text">Earn one recognized cloud or platform engineering credential, such as AWS Cloud Practitioner, to formalize the skills I've taught myself.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--pending">Not started</span> Starting in January 2027 with an AWS or Azure fundamentals certification.</p>
+                    </li>
+                </ol>
+                <p class="goal-group__workplace"><strong>Workplace goal:</strong> Ask my supervisor whether I can be looped into network administration, system configuration or other infrastructure-adjacent tasks, the closest bridge between the service desk and DevOps.</p>
+            </article>
+            <article class="panel goal-group" data-reveal>
+                <ul class="competencies__tags"><li>Agility and Adaptability Skills</li></ul>
+                <p class="goal-group__why"><strong>Why this competency:</strong> Starting a 12-month co-op means walking into tools, systems and workflows I had no part in building. Agility isn't just picking up tools; it's adjusting to how a team actually works: shifting priorities, unfamiliar ticket types and processes that don't match what I learned in school. Practising it now, with regular supervisor feedback, is lower risk than learning it under pressure later.</p>
+                <ol class="goals">
+                    <li class="goal">
+                        <p class="goal__deadline">By November 2026</p>
+                        <p class="goal__text">Use all core service desk tools (ticketing system, remote support software and internal knowledge base) to resolve routine tickets without asking a coworker for help, tracked by comparing my weekly "needed help" count against my first few weeks.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--done">Achieved</span> I resolve routine tickets on my own with all the core tools, and only ask for help on edge cases and issues I haven't seen before.</p>
+                    </li>
+                    <li class="goal">
+                        <p class="goal__deadline">By June 2027</p>
+                        <p class="goal__text">Take on at least three unfamiliar ticket categories or newly introduced tools and resolve them within standard turnaround time, without extended onboarding, confirmed by supervisor feedback each time.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--done">Achieved</span> I've resolved more than three ticket categories I hadn't handled before.</p>
+                    </li>
+                </ol>
+                <p class="goal-group__workplace"><strong>Workplace goal:</strong> Ask for early exposure to a wider range of ticket types and tools than a student usually gets, with check-ins on how quickly I'm picking things up and how each department's workflow connects.</p>
+            </article>
+            <article class="panel goal-group" data-reveal>
+                <ul class="competencies__tags"><li>Critical thinking and problem-solving skills</li></ul>
+                <p class="goal-group__why"><strong>Why this competency:</strong> I want to see whether my computer science thinking holds up outside the classroom, with time pressure, incomplete information and people depending on the outcome. I suspect finding the right problem is harder than solving it, and this is the most honest test of whether I'd actually enjoy infrastructure and platform work.</p>
+                <ol class="goals">
+                    <li class="goal">
+                        <p class="goal__deadline">By February 2027</p>
+                        <p class="goal__text">Analyze at least one month of service desk ticket data to identify the single highest-volume manual or repetitive task, and document the reasoning behind that choice.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--progress">In progress</span> Analysis is under way. A coworker and I have already agreed on one task that needs automating: submitting printer service request forms.</p>
+                    </li>
+                    <li class="goal">
+                        <p class="goal__deadline">By May 2027</p>
+                        <p class="goal__text">Apply a structured root-cause analysis to at least five tickets that needed real diagnosis, log my reasoning each time, and review the log with my supervisor to confirm my approach is sound.</p>
+                        <p class="goal__progress"><span class="goal__status goal__status--progress">In progress</span> 2 of 5 logged so far: a PDF that wouldn't open in PDF-XChange because of its file format, and laptop speakers that only worked after installing the audio driver for that specific model.</p>
+                    </li>
+                </ol>
+                <p class="goal-group__workplace"><strong>Workplace goal:</strong> Ask for past tickets so I can analyze what's repetitive or time-consuming, and walk through my reasoning with my supervisor before building anything, to confirm I'm targeting the right problem.</p>
+            </article>
+        </section>
+
+        <!-- ---------- EQ reflection ---------- -->
+        <section id="eq" class="section">
+            <h2 class="section__title" data-reveal>Emotional Intelligence</h2>
+            <div class="eq">
+                <div class="scores" data-reveal>
+                    <div class="score">
+                        <p class="score__value">86<span>/110</span></p>
+                        <p class="score__label">Empathy Quiz</p>
+                    </div>
+                    <div class="score">
+                        <p class="score__value">15<span>/20</span></p>
+                        <p class="score__label">Emotion-reading quiz</p>
+                    </div>
+                </div>
+                <article class="panel prose" data-reveal>
+                    <p>My top values are collaboration, honesty and respect. I try to put myself in other people's shoes before I act, so I can understand what they're going through, and my EQ results reflect that.</p>
+                    <p>In my first weeks at the service desk, an impatient user questioned everything I did while I was still learning the tools. I didn't take it as an attack but as a test of whether I was honest about my skills, so I asked my team for help. It turned out I was already on the right track, and I was able to help the user.</p>
+                    <div class="reflection">
+                        <p class="reflection__label">Reflection</p>
+                        <dl class="reflection__list">
+                            <div><dt>What I did</dt><dd>I took two emotional intelligence assessments, an Empathy Quiz and an emotion-reading quiz, and compared the results with how I actually handle people at work.</dd></div>
+                            <div><dt>What I learned</dt><dd>That moment with the impatient user taught me to be more confident in my skills, and that asking for help is part of being honest about what I know, not a sign of weakness.</dd></div>
+                            <div><dt>How it connects to my goals</dt><dd>DevOps and infrastructure work is collaborative, and the people affected by a broken system are often frustrated. Staying calm, understanding their side and being honest about what can and can't be fixed is as important as the technical fix.</dd></div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ---------- Vision ---------- -->
+        <section id="vision" class="section">
+            <h2 class="section__title" data-reveal>My Vision as an Engineer</h2>
+            <article class="panel prose vision" data-reveal>
+                <h3>My vision</h3>
+                <p>I want to be the kind of engineer who makes technology work for people, not the other way around. What draws me to this field is the satisfaction of working through a problem, and what keeps me here is helping the person on the other end. Working on an IT service desk has shown me how much technology can get in the way, through slow devices, repeated prompts and rules that limit what people can do. I want to solve problems efficiently, explain honestly what can and can't be fixed, and leave people feeling heard even when the answer isn't the one they hoped for.</p>
+
+                <h3>The future I want to build</h3>
+                <p>The future I want to help create is one where people spend their time on their work instead of fighting their tools. Poorly designed, inefficient tools slow people down, and in a world of automation, I believe a badly designed automated tool can cause more harm and take longer than doing the task manually. I want to build well-designed tools and workflows that make work easier for the people I support and my team. For my organization, that means staff can serve the public without technology holding them back.</p>
+
+                <h3>Who it serves</h3>
+                <p>My vision serves the common good, meaning what benefits the whole community and not just the person using a tool. Socially, well-designed tools and patient support mean that staff and residents who are less comfortable with technology aren't left behind or made to feel foolish for asking. Environmentally, our evergreen process (regularly refreshing devices) takes back old ones each year so they can be disposed of properly, and tracking every device is what makes that possible. Economically, I've learned about Total Cost of Ownership (TCO), which counts everything a device costs over its life, including support time, downtime and disposal, not just the purchase price. Replacing aging equipment on a plan also means staff aren't slowed down by it.</p>
+                <p>This approach reflects Engineers Canada's (2016, Section 5.5) guideline, which says comprehensive costing must include operating, maintenance, decommissioning, and social and environmental costs across the full life cycle, so that economic decisions aren't based on purchase price alone. Users, staff and the community that funds the organization all benefit from tools that are well chosen, well tracked and responsibly retired.</p>
+
+                <h3>What it looks like</h3>
+                <figure class="vision__figure">
+                    <img src="assets/img/pc-build.webp" alt="The first PC I built: a glass-sided case with an NVIDIA GeForce RTX graphics card, liquid CPU cooler and rainbow RGB lighting." width="530" height="533" loading="lazy">
+                    <figcaption>The first PC I built, chosen and assembled around a fixed budget. I picked parts to get the fastest machine my budget allowed, which reflects the efficiency I want in every tool I build, and I later helped others build theirs, which showed me that good technology is built together. Building it led me down the rabbit hole to where I am now.</figcaption>
+                </figure>
+
+                <p class="vision__ref"><strong>Reference:</strong> Engineers Canada. (2016). <em>National guideline on sustainable development and environmental stewardship for professional engineers.</em> <a href="https://engineerscanada.ca/guidelines-and-papers/national-guideline-on-sustainable-development-and-environmental-stewardship-for-professional-engineers" target="_blank" rel="noopener">engineerscanada.ca</a></p>
+            </article>
+        </section>
+    </main>
+
+    <!-- ---------- Footer (same on every page) ---------- -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div>
+                <p class="footer__name">Kelvin Liu</p>
+                <p><a href="mailto:kliu05@my.yorku.ca">kliu05@my.yorku.ca</a></p>
+                <p>Last updated: <time datetime="2026-12-01">December 1, 2026</time></p>
+            </div>
+            <ul class="footer__links">
+                <li><a href="https://www.linkedin.com/in/kelvin-l-a22079233" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://github.com/KelvinL2005" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://github.com/KelvinL2005/KelvinL2005.github.io" target="_blank" rel="noopener">Site source</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

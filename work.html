@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Portfolio | Kelvin Liu</title>
+    <meta name="description" content="Work samples from Kelvin Liu's co-op as an IT Service Desk Analyst at the Town of Aurora: ticket handling, root-cause analysis and an automation opportunity.">
+    <meta name="theme-color" content="#0b0f1a">
+
+    <meta property="og:title" content="Work Portfolio | Kelvin Liu">
+    <meta property="og:description" content="Work samples from Kelvin Liu's co-op as an IT Service Desk Analyst at the Town of Aurora: ticket handling, root-cause analysis and an automation opportunity.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kelvinl2005.github.io/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/optimus_primeFavicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <!-- Lets CSS know JS is available so it can enhance the nav and animations -->
+    <script>document.documentElement.classList.add("js");</script>
+    <!-- "defer" scripts run in order after the HTML is parsed, so GSAP is ready before ours -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/reveal.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ---------- Nav (same on every page) ---------- -->
+    <header class="hud">
+        <div class="hud__inner">
+            <a class="hud__brand" href="index.html">
+                <img src="assets/img/autobot.png" alt="" width="40" height="40">
+                <span>Kelvin Liu</span>
+            </a>
+
+            <button class="hud__toggle" type="button" aria-expanded="false" aria-controls="hud-menu">
+                <span class="hud__toggle-bar"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+
+            <nav id="hud-menu" class="hud__menu" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="work.html" aria-current="page">Work Portfolio</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ---------- Page header ---------- -->
+    <section class="page-head">
+        <div class="page-head__inner">
+            <h1 class="chrome-title page-head__title" data-intro>Work Portfolio</h1>
+            <p class="page-head__intro" data-intro>Samples from my co-op: how I support an organization's technology, diagnose problems and look for work worth automating.</p>
+        </div>
+    </section>
+
+    <!-- ---------- On this page (jump links to each section) ---------- -->
+    <nav class="subnav" aria-label="On this page">
+        <div class="subnav__inner">
+            <p class="subnav__label">On this page</p>
+            <ul>
+                <li><a href="#service-desk">Service desk</a></li>
+                <li><a href="#root-cause">Root-cause log</a></li>
+                <li><a href="#automation">Automation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main">
+        <section class="section section--tight">
+            <p class="section__intro" data-reveal>Work samples from my 12-month co-op as an IT Service Desk Analyst at the Town of Aurora. To keep the organization's information confidential, I describe problems and my process in general terms, without internal systems, names or data.</p>
+        </section>
+
+        <!-- ---------- Sample 1: the service desk at a glance ---------- -->
+        <section id="service-desk" class="section">
+            <h2 class="section__title" data-reveal>Supporting a Whole Organization</h2>
+            <article class="panel work-sample" data-reveal>
+                <dl class="work-sample__facts">
+                    <div><dt>Role</dt><dd>IT Service Desk Analyst, co-op</dd></div>
+                    <div><dt>Since</dt><dd>September 2026</dd></div>
+                    <div><dt>Result</dt><dd>128 tickets resolved and closed, September to November</dd></div>
+                </dl>
+                <p>I handle requests from Town staff across hardware, software and account issues, working each one through HALO using ITIL-based processes. Beyond day-to-day tickets, I prepare new and redeployed workstations by imaging and configuring them, onboard new staff by creating Active Directory accounts and managing users in the Exchange admin center, and fix many problems remotely through LogMeIn Rescue without needing an on-site visit.</p>
+                <div class="competencies">
+                    <p class="competencies__label">Lassonde competencies</p>
+                    <ul class="competencies__tags"><li>Communication Skills</li><li>Agility and Adaptability Skills</li></ul>
+                    <p class="competencies__caption">Most of the people I help aren't technical, so every ticket depends on explaining the problem and the fix clearly. Picking up HALO, Active Directory, Exchange and LogMeIn Rescue in my first months, and later handling ticket types I'd never seen, is adaptability in practice.</p>
+                </div>
+                <div class="reflection">
+                    <p class="reflection__label">Reflection</p>
+                    <dl class="reflection__list">
+                        <div><dt>What I did</dt><dd>I resolved and closed 128 tickets in my first three months, set up workstations for deployment, and created accounts for new staff.</dd></div>
+                        <div><dt>What I learned</dt><dd>I learned how an organization's infrastructure fits together, from identity and email to the devices people use every day, and that following a consistent process is what keeps a busy queue under control.</dd></div>
+                        <div><dt>How it connects to my goals</dt><dd>This is real infrastructure work, and it shows me what operations teams deal with every day. It's the foundation I'm building on toward DevOps and cloud.</dd></div>
+                    </dl>
+                </div>
+            </article>
+        </section>
+
+        <!-- ---------- Sample 2: root-cause analysis ---------- -->
+        <section id="root-cause" class="section">
+            <h2 class="section__title" data-reveal>Root-Cause Log</h2>
+            <p class="section__intro" data-reveal>One of my SMART goals is to apply a structured root-cause analysis to five tickets and review my reasoning with my supervisor. These are the first two, described in general terms.</p>
+            <div class="cases">
+                <article class="panel case" data-reveal>
+                    <h3 class="case__title">A PDF that wouldn't open</h3>
+                    <dl class="case__steps">
+                        <div><dt>Symptom</dt><dd>A staff member couldn't open a PDF in PDF-XChange.</dd></div>
+                        <div><dt>Root cause</dt><dd>The file's format, not the software or the computer.</dd></div>
+                        <div><dt>Takeaway</dt><dd>The obvious suspect, the app, wasn't the problem. Checking the file itself found the real cause.</dd></div>
+                    </dl>
+                </article>
+                <article class="panel case" data-reveal>
+                    <h3 class="case__title">Speakers with no sound</h3>
+                    <dl class="case__steps">
+                        <div><dt>Symptom</dt><dd>The speakers didn't work on one laptop.</dd></div>
+                        <div><dt>Root cause</dt><dd>That laptop model needed its own audio driver.</dd></div>
+                        <div><dt>Fix</dt><dd>Downloaded and installed the model-specific audio driver.</dd></div>
+                    </dl>
+                </article>
+            </div>
+            <div class="panel work-sample work-sample--follow" data-reveal>
+                <div class="competencies">
+                    <p class="competencies__label">Lassonde competencies</p>
+                    <ul class="competencies__tags"><li>Critical thinking and problem-solving skills</li><li>Accessing and Analyzing Information Skills</li></ul>
+                    <p class="competencies__caption">Both cases came down to looking past the first suspect: the PDF problem was the file, not the app, and the sound problem was a missing driver for one specific model. Logging my reasoning each time is how I check that my process, not just my answer, is sound.</p>
+                </div>
+                <div class="reflection">
+                    <p class="reflection__label">Reflection</p>
+                    <dl class="reflection__list">
+                        <div><dt>What I did</dt><dd>I logged my reasoning on two tickets that needed real diagnosis, from the symptom to the underlying cause and the fix.</dd></div>
+                        <div><dt>What I learned</dt><dd>Writing the reasoning down made me slow down and test my assumptions. Problems often look like one thing and turn out to be another, so I check the less obvious causes too.</dd></div>
+                        <div><dt>How it connects to my goals</dt><dd>Tracking down why something broke is the part of my job I enjoy most, and it's the core of DevOps work, where failures have to be traced across whole systems.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ---------- Sample 3: automation opportunity ---------- -->
+        <section id="automation" class="section">
+            <h2 class="section__title" data-reveal>Finding Something Worth Automating</h2>
+            <article class="panel work-sample" data-reveal>
+                <dl class="work-sample__facts">
+                    <div><dt>Status</dt><dd>In progress</dd></div>
+                    <div><dt>Goal</dt><dd>Find the single highest-volume manual task in a month of ticket data</dd></div>
+                </dl>
+                <p>As part of a SMART goal, I'm analyzing a month of service desk ticket data to find the most repetitive manual task. A coworker and I have already agreed on one strong candidate: submitting printer service request forms, which is still done by hand. My next step is to walk through my reasoning with my supervisor before building anything, to make sure I'm targeting the right problem and that automating it is realistic for the team.</p>
+                <div class="competencies">
+                    <p class="competencies__label">Lassonde competencies</p>
+                    <ul class="competencies__tags"><li>Initiative taking and entrepreneurial skills</li><li>Critical thinking and problem-solving skills</li></ul>
+                    <p class="competencies__caption">Nobody assigned me this; it's a goal I set myself to test whether my computer science thinking holds up at work. Finding the right problem, and checking it with the people who do the work, comes before writing any code.</p>
+                </div>
+                <div class="reflection">
+                    <p class="reflection__label">Reflection</p>
+                    <dl class="reflection__list">
+                        <div><dt>What I did</dt><dd>I started analyzing ticket data and, with a coworker, picked out printer service request forms as a manual task worth automating.</dd></div>
+                        <div><dt>What I learned</dt><dd>I've found that finding the right problem is harder than solving it. Agreeing on the target with a coworker who does the task every day gave me confidence it's worth the effort.</dd></div>
+                        <div><dt>How it connects to my goals</dt><dd>Automating repetitive work is a core idea in DevOps. This is my first chance to apply it to a real workflow, and it ties directly into my goal of building tools that make people's work easier.</dd></div>
+                    </dl>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- ---------- Footer (same on every page) ---------- -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div>
+                <p class="footer__name">Kelvin Liu</p>
+                <p><a href="mailto:kliu05@my.yorku.ca">kliu05@my.yorku.ca</a></p>
+                <p>Last updated: <time datetime="2026-12-10">December 10, 2026</time></p>
+            </div>
+            <ul class="footer__links">
+                <li><a href="https://www.linkedin.com/in/kelvin-l-a22079233" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://github.com/KelvinL2005" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://github.com/KelvinL2005/KelvinL2005.github.io" target="_blank" rel="noopener">Site source</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

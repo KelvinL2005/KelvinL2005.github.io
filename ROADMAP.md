@@ -50,6 +50,13 @@ Rules that apply everywhere:
 - [x] Act on Peer Review 2 feedback: Goals page with dated, measurable goals and progress.
 - [ ] Optional reviewer items: Poker code link or screenshot, VisualOS screenshot or demo link.
 
+## Final ePortfolio (due Fri Dec 11)
+- [x] Work Portfolio page: co-op work samples (service desk, root-cause log, automation opportunity), each with competency tags and a reflection, kept general for confidentiality.
+- [x] Menu shows all required pages: Home, About Me, Career, Goals, Work Portfolio, Projects, Contact.
+- [x] Act on Peer Review 3 feedback: "On this page" menus on long pages; removed raw EQ scores from Goals.
+- [x] Proofread (spell check and spacing check across all pages), every link tested, phone layout checked at 360 to 430px.
+- [ ] Open the live site in a private/incognito window before posting.
+
 ## Next
 - [ ] Project screenshots or short GIFs for Pokemon Team Analyzer and VisualOS.
 - [ ] Live demo links once the projects are deployed.

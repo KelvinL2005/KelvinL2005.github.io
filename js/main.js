@@ -22,3 +22,25 @@ document.addEventListener("keydown", (event) => {
 
 // The current page's nav link is marked in the HTML with aria-current="page",
 // so it works even without JavaScript.
+
+// "On this page" menu: highlight the section currently in the middle of the screen
+const subnavLinks = [...document.querySelectorAll(".subnav a")];
+if (subnavLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(subnavLinks.map((link) => [link.getAttribute("href").slice(1), link]));
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            subnavLinks.forEach((link) => link.classList.remove("is-current"));
+            const link = byId.get(entry.target.id);
+            if (link) {
+                link.classList.add("is-current");
+                // Keep the highlighted chip visible when the bar scrolls sideways on phones
+                link.scrollIntoView({ block: "nearest", inline: "nearest" });
+            }
+        });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    byId.forEach((_, id) => {
+        const section = document.getElementById(id);
+        if (section) sectionObserver.observe(section);
+    });
+}

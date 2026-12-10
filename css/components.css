@@ -862,45 +862,10 @@
     color: var(--muted);
 }
 
-/* ---------- Goals page: EQ scores ---------- */
+/* ---------- Goals page: EQ reflection ---------- */
 .eq {
     display: grid;
-    grid-template-columns: 1fr 2.4fr;
     gap: 1.25rem;
-    align-items: start;
-}
-
-.scores {
-    display: grid;
-    gap: 1rem;
-}
-
-.score {
-    padding: 1.25rem;
-    text-align: center;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-top: 3px solid var(--red);
-    border-radius: var(--radius);
-}
-
-.score__value {
-    margin: 0;
-    font-family: var(--font-head);
-    font-size: 2.4rem;
-    font-weight: 700;
-    line-height: 1.1;
-    color: var(--heading);
-}
-
-.score__value span {
-    font-size: 1.1rem;
-    color: var(--muted);
-}
-
-.score__label {
-    margin: 0.3rem 0 0;
-    font-size: 0.9rem;
 }
 
 /* ---------- Goals page: vision ---------- */
@@ -936,6 +901,140 @@
 .vision__ref {
     font-size: 0.85rem;
     color: var(--muted);
+}
+
+/* ---------- "On this page" menu ----------
+   Sticks under the main nav on long pages so any section is one tap away.
+   On phones the links scroll sideways inside the bar instead of wrapping. */
+.subnav {
+    position: sticky;
+    top: var(--hud-h);
+    z-index: 40;
+    background: rgba(11, 15, 26, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+}
+
+.subnav__inner {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0.5rem var(--gutter);
+}
+
+.subnav__label {
+    flex-shrink: 0;
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.subnav ul {
+    display: flex;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    list-style: none;
+    scrollbar-width: none;
+}
+
+.subnav ul::-webkit-scrollbar {
+    display: none;
+}
+
+.subnav a {
+    display: block;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    transition: border-color 0.15s, color 0.15s;
+}
+
+.subnav a:hover,
+.subnav a.is-current {
+    color: var(--heading);
+    border-color: var(--red);
+}
+
+/* Leave room for both sticky bars when jumping to a section */
+html:has(.subnav) {
+    scroll-padding-top: calc(var(--hud-h) + 4rem);
+}
+
+/* ---------- Work Portfolio ---------- */
+.work-sample__facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1rem;
+    margin: 0 0 1.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.work-sample__facts dt {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.work-sample__facts dd {
+    margin: 0;
+    font-weight: 600;
+    color: var(--heading);
+}
+
+.work-sample--follow {
+    margin-top: 1.25rem;
+}
+
+.work-sample--follow .competencies {
+    margin-top: 0;
+}
+
+.cases {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.case__title {
+    margin: 0 0 0.9rem;
+    font-size: 1.1rem;
+    color: var(--heading);
+}
+
+.case__steps {
+    display: grid;
+    gap: 0.7rem;
+    margin: 0;
+}
+
+.case__steps dt {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--red-bright);
+}
+
+.case__steps dd {
+    margin: 0.1rem 0 0;
+}
+
+@media (max-width: 700px) {
+    .subnav__label {
+        display: none;
+    }
 }
 
 /* ---------- Content still to be added (shown only until it's filled in) ---------- */
@@ -1428,7 +1527,7 @@
     .intro,
     .contact-grid,
     .goals,
-    .eq,
+    .cases,
     .vision__figure {
         grid-template-columns: 1fr;
     }

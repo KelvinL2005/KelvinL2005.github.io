@@ -1194,6 +1194,8 @@ html:has(.subnav) {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
+    /* Each card keeps its own height, so a short card isn't padded with empty space */
+    align-items: start;
 }
 
 .card {
@@ -1270,6 +1272,16 @@ html:has(.subnav) {
 .card__summary {
     margin-bottom: 1rem;
     color: var(--muted);
+}
+
+/* A short honest note, e.g. why a project has no code link or screenshot */
+.card__note {
+    margin-bottom: 1rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+    border-radius: 8px;
 }
 
 /* The personal "why I built it" story */
